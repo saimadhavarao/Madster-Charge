@@ -1,0 +1,12 @@
+# V4 root cause analysis
+
+| V3 issue | Confirmed from source | V4 correction |
+| --- | --- | --- |
+| “Which one is closer?” got charger diagnosis | Ambiguous references could inherit the previous workflow. Station selection and requested attributes were decided inside the workflow after routing. | Typed, read-only station query resolves the current subject, comparison and attributes independently. Recognized station requests cannot be reclassified as writes by the planner. |
+| Compound reply omitted details | Distance, price and comparison were mutually exclusive answer paths. | Comparison includes distance, speed and cost per option. Single-station answers combine the requested fields and carry the range warning when relevant. |
+| Half sentences and duplicate turns | Server VAD used a silence threshold and the browser immediately started one 450 ms timer after each completion. It did not track pending segments or order asynchronous final transcripts. | Semantic VAD uses low eagerness. The WebRTC client tracks audio items and completion, sorts known predecessor links, deduplicates event and item IDs, and submits only finalized groups. A short post-final grace coalesces adjacent events. |
+| Glossary appeared as transcript | V3 sent that exact glossary as the transcription prompt. The original event stream is unavailable, so the cause of the observed transcript cannot be conclusively established. | Removed the glossary from provider configuration and suppress its normalized exact match. |
+| Interrupted audio could race the next turn | Cancelled response events and new microphone input could overlap. A new request could start before the previous frontend turn settled. | Mute and clear playback on speech start, correlate playback to response and turn IDs, wait for the interrupted request to settle before submitting the next finalized turn, and remove handlers on close. |
+| Irrelevant citations on simple quotes | Station calculations were behind the general RAG gate. | Compute verified station facts from the account tier, vehicle and station catalog. Emit a retrieval-skipped reason. Policy and authorization workflows keep their existing RAG gates. |
+
+OpenAI documents [semantic VAD](https://developers.openai.com/api/docs/guides/realtime-vad) and [Realtime event identifiers](https://developers.openai.com/api/reference/resources/realtime/server-events). The local checks exercise event-ordering behavior. The new provider settings still require a live microphone check.

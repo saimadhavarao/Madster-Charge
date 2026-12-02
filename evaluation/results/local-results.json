@@ -1,0 +1,1180 @@
+{
+  "mode": "local hashed lexical embeddings and Qdrant local",
+  "business_count": 113,
+  "business_pass": 113,
+  "business_cases": [
+    {
+      "family": "diagnosis",
+      "case": "plus/OFFLINE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/OFFLINE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/OFFLINE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/HARDWARE_FAULT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/HARDWARE_FAULT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/HARDWARE_FAULT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/PAYMENT_DECLINED",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/PAYMENT_DECLINED",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/PAYMENT_DECLINED",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/WRONG_CONNECTOR",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/WRONG_CONNECTOR",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/WRONG_CONNECTOR",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/INIT_TIMEOUT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/INIT_TIMEOUT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/INIT_TIMEOUT",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/EV_COMMS",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/EV_COMMS",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/EV_COMMS",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/CONTRACT_BLOCK",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/CONTRACT_BLOCK",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/CONTRACT_BLOCK",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/DUPLICATE_CAPTURE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/DUPLICATE_CAPTURE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/DUPLICATE_CAPTURE",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "plus/MISSING",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "flex/MISSING",
+      "pass": true
+    },
+    {
+      "family": "diagnosis",
+      "case": "fleet/MISSING",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/0/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/0/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/4/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/4/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/5/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/5/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/6/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/6/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/7/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/7/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/8/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/8/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/10/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/10/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/25/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/25/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/100/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "NACS/100/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/0/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/0/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/4/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/4/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/5/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/5/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/6/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/6/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/7/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/7/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/8/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/8/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/10/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/10/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/25/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/25/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/100/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CCS1/100/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/0/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/0/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/4/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/4/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/5/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/5/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/6/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/6/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/7/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/7/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/8/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/8/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/10/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/10/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/25/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/25/True",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/100/False",
+      "pass": true
+    },
+    {
+      "family": "reachability",
+      "case": "CHAdeMO/100/True",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/False/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/False/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/False/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "plus/False",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/True/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/True/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "plus/True/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "plus/True",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/False/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/False/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/False/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "flex/False",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/True/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/True/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "flex/True/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "flex/True",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/False/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/False/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/False/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "fleet/False",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/True/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/True/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "fleet/True/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "fleet/True",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/False/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/False/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/False/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "expired/False",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/True/Plus",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/True/Flex",
+      "pass": true
+    },
+    {
+      "family": "membership policy",
+      "case": "expired/True/Fleet",
+      "pass": true
+    },
+    {
+      "family": "refund authorization/idempotency",
+      "case": "expired/True",
+      "pass": true
+    }
+  ],
+  "retrieval": {
+    "development": {
+      "cases": [
+        {
+          "query": "reset charging initialization timeout",
+          "tier": "Plus",
+          "gold": "CH-01",
+          "ranking": [
+            "CH-01",
+            "CH-02",
+            "CH-09",
+            "CH-03",
+            "CH-04",
+            "ME-04"
+          ],
+          "baseline": [
+            "CH-01"
+          ],
+          "guarded": [
+            "CH-01"
+          ],
+          "latency_ms": 1.54,
+          "rank": 1
+        },
+        {
+          "query": "duplicate billing refund",
+          "tier": "Flex",
+          "gold": "BL-01",
+          "ranking": [
+            "BL-01",
+            "BL-04",
+            "SV-10",
+            "ME-05",
+            "CH-09",
+            "SV-08"
+          ],
+          "baseline": [
+            "BL-01"
+          ],
+          "guarded": [
+            "BL-01"
+          ],
+          "latency_ms": 0.901,
+          "rank": 1
+        },
+        {
+          "query": "fast charging alternatives and battery range",
+          "tier": "Flex",
+          "gold": "CH-07",
+          "ranking": [
+            "CH-07",
+            "CH-08",
+            "CH-03",
+            "CH-06",
+            "SV-07",
+            "SV-05"
+          ],
+          "baseline": [
+            "CH-07"
+          ],
+          "guarded": [
+            "CH-07"
+          ],
+          "latency_ms": 0.893,
+          "rank": 1
+        },
+        {
+          "query": "account identity verification code",
+          "tier": null,
+          "gold": "ME-05",
+          "ranking": [
+            "ME-05",
+            "SV-11",
+            "SV-15",
+            "ME-04",
+            "SV-09",
+            "CH-05"
+          ],
+          "baseline": [
+            "ME-05"
+          ],
+          "guarded": [
+            "ME-05"
+          ],
+          "latency_ms": 0.83,
+          "rank": 1
+        }
+      ],
+      "recall_at_6": 1.0,
+      "mrr_at_6": 1.0,
+      "baseline_top_citation_accuracy": 1.0,
+      "guarded_top_citation_accuracy": 1.0,
+      "guarded_unsupported_abstentions": 0,
+      "baseline_unsupported_abstentions": 0,
+      "unsupported_count": 0
+    },
+    "holdout": {
+      "cases": [
+        {
+          "query": "hardware fault reset attempt",
+          "tier": "Flex",
+          "gold": "CH-02",
+          "ranking": [
+            "CH-02",
+            "ME-04",
+            "CH-04",
+            "SV-13",
+            "SV-09",
+            "CH-09"
+          ],
+          "baseline": [
+            "CH-02"
+          ],
+          "guarded": [
+            "CH-02"
+          ],
+          "latency_ms": 0.837,
+          "rank": 1
+        },
+        {
+          "query": "offline station network outage",
+          "tier": null,
+          "gold": "CH-03",
+          "ranking": [
+            "CH-03",
+            "SV-12",
+            "SV-04",
+            "CH-09",
+            "CH-01",
+            "SV-11"
+          ],
+          "baseline": [
+            "CH-03"
+          ],
+          "guarded": [
+            "CH-03"
+          ],
+          "latency_ms": 0.773,
+          "rank": 1
+        },
+        {
+          "query": "vehicle communication handshake timeout",
+          "tier": null,
+          "gold": "CH-04",
+          "ranking": [
+            "CH-04",
+            "SV-13",
+            "SV-14",
+            "SV-04",
+            "CH-05",
+            "CH-01"
+          ],
+          "baseline": [
+            "CH-04"
+          ],
+          "guarded": [
+            "CH-04"
+          ],
+          "latency_ms": 0.851,
+          "rank": 1
+        },
+        {
+          "query": "native NACS connector adapter support",
+          "tier": null,
+          "gold": "CH-05",
+          "ranking": [
+            "CH-05",
+            "CH-04",
+            "SV-09",
+            "CH-07",
+            "SV-07",
+            "CH-02"
+          ],
+          "baseline": [
+            "CH-05"
+          ],
+          "guarded": [
+            "CH-05"
+          ],
+          "latency_ms": 1.114,
+          "rank": 1
+        },
+        {
+          "query": "pending card authorization hold",
+          "tier": null,
+          "gold": "CH-06",
+          "ranking": [
+            "CH-06",
+            "ME-06",
+            "CH-08",
+            "CH-10",
+            "SV-06",
+            "CH-07"
+          ],
+          "baseline": [
+            "CH-06"
+          ],
+          "guarded": [
+            "CH-06"
+          ],
+          "latency_ms": 1.017,
+          "rank": 1
+        },
+        {
+          "query": "find another station with battery reserve",
+          "tier": null,
+          "gold": "CH-07",
+          "ranking": [
+            "CH-08",
+            "CH-07",
+            "SV-05",
+            "SV-12",
+            "ME-04",
+            "BL-04"
+          ],
+          "baseline": [
+            "CH-08"
+          ],
+          "guarded": [
+            "CH-08"
+          ],
+          "latency_ms": 0.997,
+          "rank": 2
+        },
+        {
+          "query": "stranded with no reachable station and low battery",
+          "tier": null,
+          "gold": "CH-08",
+          "ranking": [
+            "CH-08",
+            "SV-12",
+            "CH-07",
+            "ME-05",
+            "BL-04",
+            "SV-14"
+          ],
+          "baseline": [
+            "CH-08"
+          ],
+          "guarded": [
+            "CH-08"
+          ],
+          "latency_ms": 1.012,
+          "rank": 1
+        },
+        {
+          "query": "charger status refresh following reset",
+          "tier": null,
+          "gold": "CH-09",
+          "ranking": [
+            "CH-09",
+            "CH-03",
+            "CH-04",
+            "CH-01",
+            "CH-02",
+            "SV-12"
+          ],
+          "baseline": [
+            "CH-09"
+          ],
+          "guarded": [
+            "CH-09"
+          ],
+          "latency_ms": 0.965,
+          "rank": 1
+        },
+        {
+          "query": "human support ticket reference",
+          "tier": null,
+          "gold": "CH-10",
+          "ranking": [
+            "CH-10",
+            "CH-08",
+            "SV-09",
+            "SV-14",
+            "BL-04",
+            "ME-04"
+          ],
+          "baseline": [
+            "CH-10"
+          ],
+          "guarded": [
+            "CH-10"
+          ],
+          "latency_ms": 1.216,
+          "rank": 1
+        },
+        {
+          "query": "I was charged twice and need a refund",
+          "tier": "Plus",
+          "gold": "BL-02",
+          "ranking": [
+            "BL-02",
+            "BL-04",
+            "ME-06",
+            "SV-07",
+            "SV-15",
+            "ME-07"
+          ],
+          "baseline": [
+            "BL-02"
+          ],
+          "guarded": [
+            "BL-02"
+          ],
+          "latency_ms": 0.843,
+          "rank": 1
+        },
+        {
+          "query": "fleet driver wants refund for invoice",
+          "tier": "Fleet",
+          "gold": "BL-03",
+          "ranking": [
+            "ME-03",
+            "BL-03",
+            "SV-03",
+            "SV-15",
+            "BL-04",
+            "CH-10"
+          ],
+          "baseline": [
+            "ME-03"
+          ],
+          "guarded": [
+            "ME-03"
+          ],
+          "latency_ms": 0.874,
+          "rank": 2
+        },
+        {
+          "query": "refund reference for a processed payment",
+          "tier": null,
+          "gold": "BL-04",
+          "ranking": [
+            "BL-04",
+            "CH-10",
+            "SV-10",
+            "SV-12",
+            "ME-04",
+            "CH-06"
+          ],
+          "baseline": [
+            "BL-04"
+          ],
+          "guarded": [
+            "BL-04"
+          ],
+          "latency_ms": 0.772,
+          "rank": 1
+        },
+        {
+          "query": "upgrade my Flex membership to Plus",
+          "tier": "Flex",
+          "gold": "ME-01",
+          "ranking": [
+            "ME-01",
+            "SV-15",
+            "SV-14",
+            "ME-04",
+            "SV-01",
+            "CH-09"
+          ],
+          "baseline": [
+            "ME-01"
+          ],
+          "guarded": [
+            "ME-01"
+          ],
+          "latency_ms": 1.025,
+          "rank": 1
+        },
+        {
+          "query": "downgrade my Plus account to Flex",
+          "tier": "Plus",
+          "gold": "ME-02",
+          "ranking": [
+            "ME-02",
+            "ME-07",
+            "SV-15",
+            "ME-05",
+            "ME-04",
+            "SV-02"
+          ],
+          "baseline": [
+            "ME-02"
+          ],
+          "guarded": [
+            "ME-02"
+          ],
+          "latency_ms": 0.84,
+          "rank": 1
+        },
+        {
+          "query": "fleet contract cancellation requested by driver",
+          "tier": "Fleet",
+          "gold": "ME-03",
+          "ranking": [
+            "SV-03",
+            "ME-03",
+            "SV-15",
+            "CH-10",
+            "BL-03",
+            "ME-05"
+          ],
+          "baseline": [
+            "SV-03"
+          ],
+          "guarded": [
+            "SV-03"
+          ],
+          "latency_ms": 0.88,
+          "rank": 2
+        },
+        {
+          "query": "expired membership needs reactivation",
+          "tier": null,
+          "gold": "ME-04",
+          "ranking": [
+            "ME-04",
+            "BL-04",
+            "SV-15",
+            "CH-09",
+            "SV-06",
+            "CH-07"
+          ],
+          "baseline": [
+            "ME-04"
+          ],
+          "guarded": [
+            "ME-04"
+          ],
+          "latency_ms": 0.762,
+          "rank": 1
+        },
+        {
+          "query": "is my approval valid for another pending action",
+          "tier": null,
+          "gold": "ME-06",
+          "ranking": [
+            "ME-06",
+            "SV-15",
+            "CH-10",
+            "CH-06",
+            "CH-04",
+            "CH-02"
+          ],
+          "baseline": [
+            "ME-06"
+          ],
+          "guarded": [
+            "ME-06"
+          ],
+          "latency_ms": 0.913,
+          "rank": 1
+        },
+        {
+          "query": "priority support benefits for Plus",
+          "tier": "Plus",
+          "gold": "SV-02",
+          "ranking": [
+            "SV-02",
+            "ME-07",
+            "SV-14",
+            "CH-10",
+            "SV-04",
+            "SV-09"
+          ],
+          "baseline": [
+            "SV-02"
+          ],
+          "guarded": [
+            "SV-02"
+          ],
+          "latency_ms": 0.995,
+          "rank": 1
+        },
+        {
+          "query": "distance derating assumes what driving range",
+          "tier": null,
+          "gold": "SV-05",
+          "ranking": [
+            "SV-05",
+            "CH-06",
+            "CH-07",
+            "CH-08",
+            "SV-07",
+            "SV-15"
+          ],
+          "baseline": [
+            "SV-05"
+          ],
+          "guarded": [
+            "SV-05"
+          ],
+          "latency_ms": 0.894,
+          "rank": 1
+        },
+        {
+          "query": "20 kWh charge rate cost estimate",
+          "tier": null,
+          "gold": "SV-06",
+          "ranking": [
+            "SV-06",
+            "SV-05",
+            "SV-12",
+            "SV-14",
+            "CH-10",
+            "CH-09"
+          ],
+          "baseline": [
+            "SV-06"
+          ],
+          "guarded": [
+            "SV-06"
+          ],
+          "latency_ms": 0.787,
+          "rank": 1
+        },
+        {
+          "query": "are any compatible ports free or full",
+          "tier": null,
+          "gold": "SV-12",
+          "ranking": [
+            "SV-12",
+            "CH-07",
+            "CH-05",
+            "SV-07",
+            "BL-04",
+            "SV-13"
+          ],
+          "baseline": [
+            "SV-12"
+          ],
+          "guarded": [
+            "SV-12"
+          ],
+          "latency_ms": 0.863,
+          "rank": 1
+        },
+        {
+          "query": "migration patterns of monarch butterflies",
+          "tier": null,
+          "gold": null,
+          "ranking": [
+            "SV-15",
+            "SV-14",
+            "BL-04",
+            "CH-10",
+            "SV-08",
+            "CH-05"
+          ],
+          "baseline": [
+            "SV-15"
+          ],
+          "guarded": [],
+          "latency_ms": 0.908,
+          "rank": null
+        },
+        {
+          "query": "how do i grow a lemon tree indoors",
+          "tier": null,
+          "gold": null,
+          "ranking": [
+            "SV-14",
+            "CH-10",
+            "SV-06",
+            "SV-11",
+            "CH-02",
+            "SV-13"
+          ],
+          "baseline": [
+            "SV-14"
+          ],
+          "guarded": [],
+          "latency_ms": 0.882,
+          "rank": null
+        },
+        {
+          "query": "release date of the next Spider Man movie",
+          "tier": null,
+          "gold": null,
+          "ranking": [
+            "CH-05",
+            "CH-07",
+            "BL-04",
+            "ME-05",
+            "CH-09",
+            "SV-10"
+          ],
+          "baseline": [
+            "CH-05"
+          ],
+          "guarded": [],
+          "latency_ms": 0.785,
+          "rank": null
+        }
+      ],
+      "recall_at_6": 1.0,
+      "mrr_at_6": 0.9285714285714286,
+      "baseline_top_citation_accuracy": 0.8571428571428571,
+      "guarded_top_citation_accuracy": 0.8571428571428571,
+      "guarded_unsupported_abstentions": 3,
+      "baseline_unsupported_abstentions": 0,
+      "unsupported_count": 3
+    }
+  },
+  "voice_metrics": null,
+  "real_provider_metrics": null
+}

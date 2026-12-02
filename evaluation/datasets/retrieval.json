@@ -1,0 +1,34 @@
+{
+  "development": [
+    ["reset charging initialization timeout","Plus","CH-01"],
+    ["duplicate billing refund","Flex","BL-01"],
+    ["fast charging alternatives and battery range","Flex","CH-07"],
+    ["account identity verification code",null,"ME-05"]
+  ],
+  "holdout": [
+    ["hardware fault reset attempt","Flex","CH-02"],
+    ["offline station network outage",null,"CH-03"],
+    ["vehicle communication handshake timeout",null,"CH-04"],
+    ["native NACS connector adapter support",null,"CH-05"],
+    ["pending card authorization hold",null,"CH-06"],
+    ["find another station with battery reserve",null,"CH-07"],
+    ["stranded with no reachable station and low battery",null,"CH-08"],
+    ["charger status refresh following reset",null,"CH-09"],
+    ["human support ticket reference",null,"CH-10"],
+    ["I was charged twice and need a refund","Plus","BL-02"],
+    ["fleet driver wants refund for invoice","Fleet","BL-03"],
+    ["refund reference for a processed payment",null,"BL-04"],
+    ["upgrade my Flex membership to Plus","Flex","ME-01"],
+    ["downgrade my Plus account to Flex","Plus","ME-02"],
+    ["fleet contract cancellation requested by driver","Fleet","ME-03"],
+    ["expired membership needs reactivation",null,"ME-04"],
+    ["is my approval valid for another pending action",null,"ME-06"],
+    ["priority support benefits for Plus","Plus","SV-02"],
+    ["distance derating assumes what driving range",null,"SV-05"],
+    ["20 kWh charge rate cost estimate",null,"SV-06"],
+    ["are any compatible ports free or full",null,"SV-12"],
+    ["migration patterns of monarch butterflies",null,null],
+    ["how do i grow a lemon tree indoors",null,null],
+    ["release date of the next Spider Man movie",null,null]
+  ]
+}
