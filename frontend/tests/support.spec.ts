@@ -137,12 +137,11 @@ test("mock realtime events test playback interruption and shared turns",async({p
   }})));
   expect((await (await recording).json()).recorded).toBe(true);
   await expect(page.getByText("Interrupted",{exact:true})).toBeVisible();
-  const closer = page.waitForResponse(response=>response.url().endsWith("/turn") && response.ok());
   await page.evaluate(()=>window.dispatchEvent(new CustomEvent("test-realtime",{detail:{
     type:"conversation.item.input_audio_transcription.completed",item_id:"interrupt",
     transcript:"Wait, just tell me which one is closer.",
   }})));
-  expect(await (await closer).text()).toContain("River Market is closer, at 2.4 miles.");
+  await expect(page.getByText("River Market is closer, at 2.4 miles.", {exact:true})).toBeVisible();
   await expect(page.getByText("Speaking",{exact:true})).toBeVisible();
   await page.getByText("Reviewer controls",{exact:true}).click();
   await page.getByLabel("Inject a demo fault").selectOption("voice_disconnect");
